@@ -3,7 +3,55 @@
 <p align="center">
   <img src="Flappy%20Banana%20Ultimate%20Game%20Banner.png" alt="Flappy Banana Ultimate Banner" width="100%">
 </p>
+## 🎬 Gameplay Video Previews
 
+Experience Flappy Banana Ultimate through these gameplay videos!
+
+### 📱 Portrait Gameplay
+
+<video src="1080x1620px-Flappy-Banana-Ultimate.mp4" controls width="100%"></video>
+
+[▶ Watch Portrait Gameplay](1080x1620px-Flappy-Banana-Ultimate.mp4)
+
+### 🖥️ Landscape Gameplay
+
+<video src="1920x1080px-Flappy-Banana-Ultima.mp4" controls width="100%"></video>
+
+[▶ Watch Landscape Gameplay](1920x1080px-Flappy-Banana-Ultima.mp4)
+
+---
+
+## 🖼️ Game Screenshots & Gallery
+
+Explore the graphics, promotional artwork, and different visual assets of Flappy Banana Ultimate.
+
+<p align="center">
+  <img src="Flappy%20Banana%20Ultimate%20Game%20Banner.png" width="100%" alt="Flappy Banana Ultimate Banner">
+</p>
+
+<p align="center">
+  <img src="1920x1080px-resize-Flappy%20Banana%20Ultimate%20Game.png" width="48%" alt="Landscape Game Preview">
+  <img src="800x1200px-resize-Flappy%20Banana%20Ultimate%20Game.png" width="48%" alt="Portrait Game Preview">
+</p>
+
+<p align="center">
+  <img src="800x800px-resize-Flappy%20Banana%20Ultimate%20Game.png" width="65%" alt="Square Game Artwork">
+</p>
+
+---
+
+## 📂 Media Assets
+
+This repository includes:
+
+- MP4 gameplay demonstration videos.
+- Landscape promotional graphics.
+- Portrait promotional graphics.
+- Square game artwork.
+- Main game banner.
+- HTML5 game source code.
+
+All media assets are included in this repository for showcasing the game.
 <h3 align="center">A Fun, Challenging & Addictive HTML5 Arcade Experience!</h3>
 
 <p align="center">
